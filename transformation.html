@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Конфігуратор Рішення - AI.PONTENKO</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">AI<span class="highlight">.PONTENKO</span></div>
+            <nav class="nav">
+                <a href="index.html">Головна</a>
+                <a href="about.html">Про нас</a>
+                <a href="blog.html">Блог</a>
+                <a href="contact.html" class="btn-small">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="config-section">
+        <div class="container">
+            
+            <div class="config-interface">
+                <div class="config-sidebar">
+                    <div class="sidebar-header">
+                        <h2>НАЛАШТУВАННЯ</h2>
+                        <span class="status-badge">АКТИВНО</span>
+                    </div>
+                    <div class="steps-list">
+                        <div class="step-item active">
+                            <span class="step-num">01</span>
+                            <span class="step-text">Вибір модулів</span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">02</span>
+                            <span class="step-text">Параметри середовища</span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">03</span>
+                            <span class="step-text">Авторизація</span>
+                        </div>
+                    </div>
+                    <div class="system-logs">
+                        <p>> Ініціалізація майстра...</p>
+                        <p>> Очікування вводу даних...</p>
+                        <p class="blink">_</p>
+                    </div>
+                </div>
+
+                <div class="config-main">
+                    <form class="tech-form">
+                        
+                        <div class="form-block">
+                            <h3 class="block-title">01. ОБЕРІТЬ ЦІЛЬОВЕ ЗАВДАННЯ</h3>
+                            <div class="tech-grid">
+                                <label class="tech-card">
+                                    <input type="radio" name="goal" value="automation" checked>
+                                    <div class="tech-content">
+                                        <div class="tech-icon">⚡</div>
+                                        <span>Автопілот</span>
+                                        <p class="small-desc">Повна автоматизація процесів</p>
+                                    </div>
+                                </label>
+
+                                <label class="tech-card">
+                                    <input type="radio" name="goal" value="analytics">
+                                    <div class="tech-content">
+                                        <div class="tech-icon">📈</div>
+                                        <span>Big Data</span>
+                                        <p class="small-desc">Глибинний аналіз даних</p>
+                                    </div>
+                                </label>
+
+                                <label class="tech-card">
+                                    <input type="radio" name="goal" value="nlp">
+                                    <div class="tech-content">
+                                        <div class="tech-icon">💬</div>
+                                        <span>NLP / Мова</span>
+                                        <p class="small-desc">Чат-боти та комунікація</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-block">
+                            <h3 class="block-title">02. СЕКТОР ІНДУСТРІЇ</h3>
+                            <div class="select-wrapper">
+                                <select class="tech-input">
+                                    <option value="" disabled selected>Оберіть вашу галузь...</option>
+                                    <option value="retail">Ритейл та E-commerce</option>
+                                    <option value="fintech">Банкінг та Фінтех</option>
+                                    <option value="logistics">Логістика та Постачання</option>
+                                    <option value="military">Кібербезпека та Охорона</option>
+                                </select>
+                                <div class="select-arrow">▼</div>
+                            </div>
+                        </div>
+
+                        <div class="form-block">
+                            <h3 class="block-title">03. ІДЕНТИФІКАЦІЯ КОРИСТУВАЧА</h3>
+                            <div class="input-group">
+                                <input type="text" class="tech-input" placeholder="ІМ'Я ДОСТУПУ (ПІБ)">
+                                <input type="email" class="tech-input" placeholder="EMAIL ДЛЯ ЗВ'ЯЗКУ">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary full-width tech-btn">ЗАПУСТИТИ ТРАНСФОРМАЦІЮ >></button>
+
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Пронтенко О.В. 21і  СТВОРЕННЯ ВЕБСАЙТУ, ПРИСВЯЧЕНОГО РОЗРОБКІ ВЕБСАЙТУ ПРИСВЯЧЕНОГО ТЕХНОЛОГІЇ ШТУЧНОГО ІНТЕКТУ. 2025</p>
+        </div>
+    </footer>
+
+</body>
+</html>
